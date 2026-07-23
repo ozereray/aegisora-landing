@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aegisora — Governance & Security for AI Agents</title>
+<meta name="description" content="Aegisora gives security and compliance teams real-time visibility, policy enforcement, and audit-ready records for every AI agent operating inside the enterprise." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Aegisora — Governance & Security for AI Agents" />
+<meta property="og:description" content="See what your AI agents do, before it becomes a problem. Real-time monitoring, policy enforcement, and audit-ready records for enterprise AI." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://aegisora.ai" />
+<meta property="og:image" content="https://aegisora.ai/assets/og-image.png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@aegisora_ai" />
+<meta name="twitter:title" content="Aegisora — Governance & Security for AI Agents" />
+<meta name="twitter:description" content="Real-time visibility, policy enforcement, and audit-ready records for every AI agent in your enterprise." />
+
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+<link rel="canonical" href="https://aegisora.ai" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <svg viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 3 L59 15 V34.5 C59 52 47.5 63.5 32 69 C16.5 63.5 5 52 5 34.5 V15 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M32 24 L44 48 H20 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+      Aegisora
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#enterprise">Enterprise</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+
+    <a href="#waitlist" class="btn btn-primary nav-cta">Request early access</a>
+
+    <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu">
+    <a href="#how-it-works">How it works</a>
+    <a href="#enterprise">Enterprise</a>
+    <a href="/blog/">Blog</a>
+    <a href="#waitlist">Request early access</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Agent governance infrastructure</div>
+        <h1>See what your AI agents do. <em>Before it becomes a problem.</em></h1>
+        <p class="lede">
+          Aegisora gives security and compliance teams real-time visibility, automatic policy enforcement,
+          and audit-ready records for every AI agent operating inside the enterprise.
+        </p>
+
+        <form class="hero-form" id="waitlistFormHero" data-waitlist-form action="https://formspree.io/f/xpqvydpb" method="POST">
+          <div class="field-row">
+            <input class="input" type="email" name="email" placeholder="Work email" required aria-label="Work email" />
+            <button class="btn btn-primary" type="submit">Request early access</button>
+          </div>
+          <input type="hidden" name="source" value="hero" />
+          <p class="form-note">We're onboarding a limited number of design partners in 2026. No spam, ever.</p>
+        </form>
+        <div class="form-success" role="status">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          You're on the list. We'll be in touch shortly.
+        </div>
+
+        <a href="#how-it-works" class="hero-secondary-link">
+          See how it works
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        </a>
+      </div>
+
+      <!-- Signature element -->
+      <div class="ledger" aria-hidden="true">
+        <div class="ledger-bar">
+          <div class="ledger-dots"><span></span><span></span><span></span></div>
+          <span>agent_activity_ledger</span>
+          <span class="ledger-live">live</span>
+        </div>
+        <div class="ledger-body" id="ledgerBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM ============ -->
+  <section class="problem section-divider">
+    <div class="container problem-grid">
+      <div>
+        <div class="eyebrow">The gap</div>
+        <h2>Autonomous, and mostly unseen.</h2>
+        <p>
+          AI agents are already making decisions, moving money, touching customer data, and shipping code —
+          often without a human checking the outcome. Most organizations can tell you what their agents
+          are supposed to do. Very few can tell you what they actually did last Tuesday at 3am.
+        </p>
+        <p>
+          As agent adoption scales across teams, that blind spot compounds. Aegisora exists to close it,
+          before it becomes an incident, an audit failure, or a headline.
+        </p>
+      </div>
+
+      <div class="signal-list">
+        <div class="signal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+          <div>
+            <h4>Every action logged</h4>
+            <p>A continuous, tamper-evident record of what each agent did, when, and why.</p>
+          </div>
+        </div>
+        <div class="signal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div>
+            <h4>Every policy enforced</h4>
+            <p>Governance rules run inline, in real time — not as a report you read after the fact.</p>
+          </div>
+        </div>
+        <div class="signal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          <div>
+            <h4>Every decision explainable</h4>
+            <p>When something gets flagged or blocked, you can see exactly which rule triggered it, and why.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS (real pipeline) ============ -->
+  <section class="pipeline" id="how-it-works">
+    <div class="container">
+      <div class="pipeline-head">
+        <div class="eyebrow">How it works</div>
+        <h2>One pipeline. Every agent, every action, in order.</h2>
+      </div>
+
+      <div class="pipeline-steps">
+        <div class="pipeline-step">
+          <div class="pipeline-num">01 — Monitor</div>
+          <h3>Capture every action</h3>
+          <p>Aegisora sits alongside your agents and captures every action they take across your stack, as it happens — no code rewrite required.</p>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipeline-num">02 — Enforce</div>
+          <h3>Apply policy in real time</h3>
+          <p>Governance rules run inline. Risky actions get flagged for review or blocked outright, before they reach production.</p>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipeline-num">03 — Prove</div>
+          <h3>Generate the record</h3>
+          <p>Every decision is logged into an audit-ready trail your security, compliance, and leadership teams can actually use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENTERPRISE ============ -->
+  <section class="enterprise" id="enterprise">
+    <div class="container enterprise-grid">
+      <div>
+        <div class="eyebrow">Designed for regulated environments</div>
+        <h2>Governance your security and compliance teams already trust.</h2>
+        <p>
+          Aegisora is built from the ground up to align with the frameworks enterprise compliance teams
+          already work within — so adopting agent governance doesn't mean building a new review process
+          from scratch.
+        </p>
+        <div class="framework-row">
+          <span class="framework-chip">SOC 2</span>
+          <span class="framework-chip">GDPR</span>
+          <span class="framework-chip">ISO 27001</span>
+          <span class="framework-chip">NIST AI RMF</span>
+        </div>
+      </div>
+
+      <div class="enterprise-list">
+        <div class="enterprise-list-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          <p>Deploys alongside your existing agent stack — no migration, no rebuild.</p>
+        </div>
+        <div class="enterprise-list-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          <p>Role-based access so security, compliance, and engineering each see what they need.</p>
+        </div>
+        <div class="enterprise-list-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          <p>Exportable, audit-ready reporting built for review cycles you already run.</p>
+        </div>
+        <div class="enterprise-list-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          <p>A dedicated onboarding partner for every design partner in our early cohort.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOG PREVIEW ============ -->
+  <section class="blog-preview">
+    <div class="container">
+      <div class="blog-preview-head">
+        <div>
+          <div class="eyebrow">From the team</div>
+          <h2>Notes on agent governance</h2>
+        </div>
+        <a href="/blog/" class="btn btn-ghost">Visit the blog</a>
+      </div>
+
+      <div class="blog-grid">
+        <a class="blog-card" href="/blog/agent-governance-101.html">
+          <div class="blog-tag">Foundations</div>
+          <h3>AI agent governance 101: what it is and why it can't wait</h3>
+          <p>A plain-language introduction to what governance means once agents start acting on their own.</p>
+          <span class="read-more">Read the post →</span>
+        </a>
+        <a class="blog-card" href="/blog/">
+          <div class="blog-tag">Risk</div>
+          <h3>The hidden risks of unmonitored autonomous AI</h3>
+          <p>Where blind spots form as agent adoption scales across engineering and operations teams.</p>
+          <span class="read-more">Coming soon →</span>
+        </a>
+        <a class="blog-card" href="/blog/">
+          <div class="blog-tag">Compliance</div>
+          <h3>Preparing your AI stack for the next compliance cycle</h3>
+          <p>A practical checklist for security and compliance teams ahead of their next review.</p>
+          <span class="read-more">Coming soon →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta section-divider" id="waitlist">
+    <div class="container">
+      <h2>Be first to secure your agents.</h2>
+      <p class="lede">Join the design partner waitlist and help shape how Aegisora ships.</p>
+
+      <form class="hero-form" id="waitlistFormFinal" data-waitlist-form action="https://formspree.io/f/xpqvydpb" method="POST">
+        <div class="field-row">
+          <input class="input" type="email" name="email" placeholder="Work email" required aria-label="Work email" />
+          <button class="btn btn-primary" type="submit">Request early access</button>
+        </div>
+        <input type="hidden" name="source" value="final-cta" />
+        <p class="form-note">We're onboarding a limited number of design partners in 2026. No spam, ever.</p>
+      </form>
+      <div class="form-success" role="status">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+        You're on the list. We'll be in touch shortly.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="brand">
+          <svg viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 3 L59 15 V34.5 C59 52 47.5 63.5 32 69 C16.5 63.5 5 52 5 34.5 V15 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M32 24 L44 48 H20 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+          Aegisora
+        </a>
+        <p>Governance and security infrastructure for AI agents. Built for the enterprise.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#how-it-works">How it works</a>
+          <a href="#enterprise">Enterprise</a>
+          <a href="#waitlist">Early access</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="/blog/">Blog</a>
+          <a href="mailto:hello.aegisora@gmail.com">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Aegisora. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://x.com/aegisora_ai" aria-label="Aegisora on X" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-7.1l-5.6-7.3L4.1 22H1l8.1-9.3L0.7 2h7.3l5.1 6.7L18.9 2zm-1.2 18h1.7L6.4 4h-1.8l13.1 16z"/></svg>
+        </a>
+        <a href="https://linkedin.com/company/aegisora" aria-label="Aegisora on LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.83-2.1 3.77-2.1 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.6c0-1.58-.03-3.6-2.2-3.6-2.2 0-2.54 1.72-2.54 3.5V23h-4V8.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
